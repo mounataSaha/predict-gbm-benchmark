@@ -1,0 +1,14 @@
+{
+  "rule": "test set, 1-mm rings; success = lower 95% bootstrap CI of the paired AUC difference > 0 and Holm p < 0.05 over the six scores",
+  "level2_beyond_distance_and_tissue_references": false,
+  "level3_rank_fusion_beyond_anatomy_only": false,
+  "single_models_beyond_anatomy_only": {
+    "unet": false,
+    "sbtc": false,
+    "gliodil": false,
+    "pinngbm": false,
+    "rank_fusion": false
+  },
+  "added_value_fusion_over_anatomy_only": false,
+  "wording": "only the weaker statement allowed (see tables)"
+}

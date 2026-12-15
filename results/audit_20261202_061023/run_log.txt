@@ -1,0 +1,29 @@
+Colab free disk: 107.6 GB
+Archive ready in 7.1 min (size verified; full sha256 was verified in an earlier run)
+Extracted 4353 files in 3.2 min
+Subjects: 243 | files: 4353 (expected 243 and 4353)
+Spot check differences: 0
+Locked split verified (sha256 ok): dev 164, test 71 (test untouched)
+tracts_sri24 folders found (excluding archives): ['Dataset/02_Tract_Priors/tracts_sri24']
+Tracts loaded: 64 | support voxels: 1,330,433
+Running step8_audit_checks_v1.py
+Outputs -> /content/drive/MyDrive/Brain Tumor/Results/audit_checks/audit_20261202_061023
+  25/235 subjects  2.3 min
+  50/235 subjects  4.6 min
+  75/235 subjects  6.8 min
+  100/235 subjects  9.0 min
+  125/235 subjects  11.1 min
+  150/235 subjects  13.2 min
+  175/235 subjects  15.2 min
+  200/235 subjects  17.2 min
+  225/235 subjects  19.3 min
+Voxel analysis done in 20.0 min
+check vs final_20261201_225400: unet enh coverage max |diff| = 1.11e-16
+check vs final_20261201_225400: sbtc enh coverage max |diff| = 1.11e-16
+check vs final_20261201_225400: gliodil enh coverage max |diff| = 1.11e-16
+check vs final_20261201_225400: pinngbm enh coverage max |diff| = 1.11e-16
+check vs final_20261201_225400: rank_fusion enh coverage max |diff| = 1.11e-16
+check: standard recall vs final_eval max |diff| = 1.11e-16
+check vs consdist_20261202_004330: auc_k max |diff| = 1.11e-16
+check vs consdist_20261202_004330: auc_negdist max |diff| = 1.11e-16
+check vs consdist_20261202_004330: auc_fusion max |diff| = 1.11e-16

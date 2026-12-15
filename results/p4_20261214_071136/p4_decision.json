@@ -1,0 +1,23 @@
+{
+  "rule": "test set, enhancing coverage at 1.00 x V, like-for-like domain; success = lower 95% bootstrap CI > 0 and Holm p < 0.05",
+  "C1_rank_fusion_beats_anat_plan": false,
+  "C2_anat_plus_rank_fusion_beats_anat_plan": false,
+  "rank_fusion_minus_anat_pp_test": -0.6027667255168002,
+  "ci95_test": [
+    -2.2964171151582287,
+    0.6589073455102025
+  ],
+  "ci90_test": [
+    -1.9602156242644984,
+    0.4889206870650083
+  ],
+  "equivalent_within_2pp": true,
+  "single_models_beat_anat_plan_test": {
+    "unet": false,
+    "sbtc": false,
+    "gliodil": false,
+    "pinngbm": false,
+    "rank_fusion": false
+  },
+  "wording": "the anatomy-only plan reaches equivalent coverage (rank fusion minus anatomy inside +-2 pp, 90% CI)"
+}

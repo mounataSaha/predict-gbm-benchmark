@@ -1,0 +1,9 @@
+subject,split,failure,bin,n_vox,standard,unet_published,unet,sbtc,gliodil,pinngbm,rank_fusion
+tum_gbm_083,dev,False,0-5,1308,1.0,1.0,0.9938837920489296,1.0,,1.0,1.0
+tum_gbm_083,dev,False,5-15,86,1.0,1.0,0.8837209302325582,1.0,,1.0,1.0
+tum_gbm_083,dev,False,15-30,0,,,,,,,
+tum_gbm_083,dev,False,>30,0,,,,,,,
+tum_gbm_103,test,False,0-5,21,1.0,1.0,1.0,1.0,,1.0,1.0
+tum_gbm_103,test,False,5-15,0,,,,,,,
+tum_gbm_103,test,False,15-30,0,,,,,,,
+tum_gbm_103,test,False,>30,0,,,,,,,

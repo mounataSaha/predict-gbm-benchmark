@@ -1,0 +1,37 @@
+{
+  "script": "step10_supervisor_checks_v1.py",
+  "status": "post hoc, exploratory",
+  "plan_sha256": "c1fdfd7d096e1e0261f4eb2ee82d9e97def9e8e9a9322952ee1548ab32480a59",
+  "split_sha256": "5478ef481dfb9bce9214eec21349375e570612696ca8df2d3aaaf89dc095f56b",
+  "n_dev": 164,
+  "n_test": 71,
+  "bootstrap": {
+    "n": 4000,
+    "seed": 0
+  },
+  "cv_seed": 2026,
+  "domain_mm": 30.0,
+  "eligibility": {
+    "min_vox": 500,
+    "min_rec": 20
+  },
+  "degenerate_gliodil": [
+    "tum_gbm_083",
+    "tum_gbm_103"
+  ],
+  "idh_mutant_ids": [
+    "RHUH-0001",
+    "RHUH-0023",
+    "RHUH-0035",
+    "RHUH-0037"
+  ],
+  "env": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "nibabel": "5.5.0"
+  },
+  "run_utc": "2026-12-14T06:33:24.226060+00:00"
+}

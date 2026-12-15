@@ -1,0 +1,30 @@
+Colab free disk: 107.6 GB
+Archive ready in 2.7 min (size verified; full sha256 was verified in an earlier run)
+Extracted 4353 files in 2.9 min
+Subjects: 243 | files: 4353 (expected 243 and 4353)
+Spot check differences: 0
+Locked split verified (sha256 ok): dev 164, test 71 (test untouched)
+tracts_sri24 folders found (excluding archives): ['Dataset/02_Tract_Priors/tracts_sri24']
+Tracts loaded: 64 | support voxels: 1,330,433
+Running step9_reviewer_checks_v1.py
+Outputs -> /content/drive/MyDrive/Brain Tumor/Results/reviewer_checks/rc_20261205_042815
+IDH-mutant subjects to exclude in D3: none given (D3 skipped)
+ADC archive: 200 files, 152 with "adc" in the name, 150 of our 235 subjects matched (0.5 min)
+First ADC file names (for checking the matching): mnt/Drive2/lucas/predict_gbm_adc_pet/tum_gbm_001/adc.nii.gz | mnt/Drive2/lucas/predict_gbm_adc_pet/tum_gbm_082/adc.nii.gz | mnt/Drive2/lucas/predict_gbm_adc_pet/tum_gbm_131/adc.nii.gz | mnt/Drive2/lucas/predict_gbm_adc_pet/tum_gbm_015/adc.nii.gz | mnt/Drive2/lucas/predict_gbm_adc_pet/tum_gbm_028/adc.nii.gz | mnt/Drive2/lucas/predict_gbm_adc_pet/tum_gbm_064/adc.nii.gz | mnt/Drive2/lucas/predict_gbm_adc_pet/tum_gbm_002/adc.nii.gz | mnt/Drive2/lucas/predict_gbm_adc_pet/tum_gbm_128/adc.nii.gz
+  25/235 subjects  3.0 min
+  50/235 subjects  6.3 min
+  75/235 subjects  9.2 min
+  100/235 subjects  12.3 min
+  125/235 subjects  15.3 min
+  150/235 subjects  18.1 min
+  175/235 subjects  20.8 min
+  200/235 subjects  23.5 min
+  225/235 subjects  26.5 min
+Voxel pass done in 27.6 min
+check vs final_20261201_225400: unet coverage max |diff| = 1.11e-16
+check vs final_20261201_225400: sbtc coverage max |diff| = 1.11e-16
+check vs final_20261201_225400: gliodil coverage max |diff| = 1.11e-16
+check vs final_20261201_225400: pinngbm coverage max |diff| = 1.11e-16
+check vs final_20261201_225400: rank_fusion coverage max |diff| = 1.11e-16
+check vs audit_20261202_061023: 1-mm ring rows 2009 common of 2009 / 2009; auc_unet max |diff| = 1.11e-16
+check: concentric plan at V vs standard plan coverage, mean |diff| = 0.00 pp (small but non-zero is expected: the standard plan expands the core and is clipped to the brain mask)

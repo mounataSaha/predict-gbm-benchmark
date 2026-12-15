@@ -1,0 +1,62 @@
+Colab free disk: 107.6 GB
+Archive ready in 2.5 min (size verified; full sha256 was verified in an earlier run)
+Extracted 4353 files in 3.3 min
+Subjects: 243 | files: 4353 (expected 243 and 4353)
+Spot check differences: 0
+Locked split verified (sha256 ok): dev 164, test 71 (test untouched)
+tracts_sri24 folders found (excluding archives): ['Dataset/02_Tract_Priors/tracts_sri24']
+Tracts loaded: 64 | support voxels: 1,330,433
+Running step10_supervisor_checks_v1.py
+New run sc_20261214_052337
+Outputs -> /content/drive/MyDrive/Brain Tumor/Results/supervisor_checks/sc_20261214_052337
+Analysis plan v3 sha256: c1fdfd7d096e1e0261f4eb2ee82d9e97def9e8e9a9322952ee1548ab32480a59
+sklearn 1.6.1, scipy 1.16.3
+  stage 1: 25/235 patients, 3.6 min
+  stage 1: 50/235 patients, 7.3 min
+  stage 1: 75/235 patients, 10.6 min
+  stage 1: 100/235 patients, 14.3 min
+  stage 1: 125/235 patients, 17.6 min
+  stage 1: 150/235 patients, 21.1 min
+  stage 1: 175/235 patients, 24.6 min
+  stage 1: 200/235 patients, 28.1 min
+  stage 1: 225/235 patients, 31.3 min
+Stage 1 done in 32.6 min; distance fallbacks used: [('Patient-040', 'enhancing->core'), ('tum_gbm_003', 'enhancing->core'), ('tum_gbm_005', 'enhancing->core'), ('tum_gbm_008', 'enhancing->core'), ('tum_gbm_010', 'enhancing->core'), ('tum_gbm_015', 'enhancing->core'), ('tum_gbm_032', 'enhancing->core'), ('tum_gbm_034', 'enhancing->core'), ('tum_gbm_039', 'enhancing->core'), ('tum_gbm_048', 'enhancing->core'), ('tum_gbm_049', 'enhancing->core'), ('tum_gbm_061', 'enhancing->core'), ('tum_gbm_067', 'enhancing->core'), ('tum_gbm_071', 'enhancing->core'), ('tum_gbm_072', 'enhancing->core'), ('tum_gbm_087', 'enhancing->core')]
+Anatomy model: 3,280,000 sampled development voxels, 65,154 recurrence voxels (1.99%)
+Reference ordering fitted on development voxels: nearest-label recurrence rates {1: 0.09318574541083369, 2: 0.014094636924787329, 3: 0.09119262239943249}; tissue orientation {'csf': -1.0, 'gm': -1.0, 'wm': 1.0}
+  anat: C=0.01 5-fold log-loss 0.08287 (0.7 min)
+  anat: C=0.1 5-fold log-loss 0.08289 (1.0 min)
+  anat: C=1 5-fold log-loss 0.08289 (1.4 min)
+  anat: C=10 5-fold log-loss 0.08289 (1.7 min)
+  anat_nl: C=0.01 5-fold log-loss 0.07964 (2.5 min)
+  anat_nl: C=0.1 5-fold log-loss 0.07958 (3.1 min)
+  anat_nl: C=1 5-fold log-loss 0.07963 (3.7 min)
+  anat_nl: C=10 5-fold log-loss 0.07965 (4.3 min)
+Stage 2 done in 23.1 min; best C: anat 0.01, anat_nl 0.1
+  stage 3: 25/235 patients, 1.7 min
+  stage 3: 50/235 patients, 3.3 min
+  stage 3: 75/235 patients, 4.8 min
+  stage 3: 100/235 patients, 6.5 min
+  stage 3: 125/235 patients, 7.9 min
+  stage 3: 150/235 patients, 9.2 min
+  stage 3: 175/235 patients, 10.5 min
+  stage 3: 200/235 patients, 11.6 min
+  stage 3: 225/235 patients, 13.1 min
+Stage 3 done in 13.6 min
+check vs final_20261201_225400: standard enh coverage max |diff| = 0.00e+00
+check vs final_20261201_225400: unet_published enh coverage max |diff| = 0.00e+00
+check vs final_20261201_225400: unet enh coverage max |diff| = 0.00e+00
+check vs final_20261201_225400: sbtc enh coverage max |diff| = 0.00e+00
+check vs final_20261201_225400: gliodil enh coverage max |diff| = 0.00e+00
+check vs final_20261201_225400: pinngbm enh coverage max |diff| = 0.00e+00
+check vs final_20261201_225400: rank_fusion enh coverage max |diff| = 0.00e+00
+check: volume curve at 1.00 vs plan-v1 curve (rank_fusion) max |diff| = 0.00e+00
+check: volume curve at 1.00 vs plan-v1 curve (unet) max |diff| = 0.00e+00
+check vs audit_20261202_061023: ring AUC unet max |diff| = 0.00e+00 over 2009 patient-rings
+check vs audit_20261202_061023: ring AUC sbtc max |diff| = 0.00e+00 over 2009 patient-rings
+check vs audit_20261202_061023: ring AUC gliodil max |diff| = 0.00e+00 over 2009 patient-rings
+check vs audit_20261202_061023: ring AUC pinngbm max |diff| = 0.00e+00 over 2009 patient-rings
+check vs audit_20261202_061023: ring AUC rank_fusion max |diff| = 0.00e+00 over 2009 patient-rings
+check vs audit_20261202_061023: ring AUC k max |diff| = 0.00e+00 over 2009 patient-rings
+(consistency checks skipped: 'auc_negdist_s8')
+RHUH subjects in the analysis: 40; mapped IDH-mutant numbers [1, 23, 35, 37] to ['RHUH-0001', 'RHUH-0023', 'RHUH-0035', 'RHUH-0037']
+Stage 4 done in 0.5 min

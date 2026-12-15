@@ -1,0 +1,13 @@
+{
+  "script": "step8_audit_checks_v1.py",
+  "status": "exploratory, post hoc",
+  "env": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "nibabel": "5.4.2"
+  },
+  "run_utc": "2026-12-02T06:30:28.194300+00:00"
+}

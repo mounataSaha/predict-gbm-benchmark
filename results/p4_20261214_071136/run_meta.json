@@ -1,0 +1,19 @@
+{
+  "script": "step11_plan_v4_coverage_v1.py",
+  "status": "post hoc, exploratory",
+  "plan_sha256": "af3c1e21d71c6e7dc013c144a6e66539767171c7c4ccf3b9a3163bcb1d1bfe6c",
+  "source_run": "sc_20261214_052337",
+  "n_patients": 235,
+  "bootstrap": {
+    "n": 4000,
+    "seed": 0
+  },
+  "equivalence_margin_pp": 2.0,
+  "env": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  },
+  "run_utc": "2026-12-14T07:14:25.496181+00:00"
+}

@@ -1,0 +1,28 @@
+Colab free disk: 55.1 GB
+Archive ready in 0.0 min (size verified; full sha256 was verified in an earlier run)
+Subjects: 243 | files: 4353 (expected 243 and 4353)
+Spot check differences: 0
+Locked split verified (sha256 ok): dev 164, test 71 (test untouched)
+tracts_sri24 folders found (excluding archives): ['Dataset/02_Tract_Priors/tracts_sri24']
+Tracts loaded: 64 | support voxels: 1,330,433
+Running step11_plan_v4_coverage_v1.py
+Plan v4 checks. Source run sc_20261214_052337; outputs -> /content/drive/MyDrive/Brain Tumor/Results/plan_v4_checks/p4_20261214_071136
+Analysis plan v4 sha256: af3c1e21d71c6e7dc013c144a6e66539767171c7c4ccf3b9a3163bcb1d1bfe6c
+scipy 1.16.3
+  coverage curves: 25/235 patients, 0.3 min
+  coverage curves: 50/235 patients, 0.6 min
+  coverage curves: 75/235 patients, 0.8 min
+  coverage curves: 100/235 patients, 1.1 min
+  coverage curves: 125/235 patients, 1.4 min
+  coverage curves: 150/235 patients, 1.6 min
+  coverage curves: 175/235 patients, 1.9 min
+  coverage curves: 200/235 patients, 2.1 min
+  coverage curves: 225/235 patients, 2.4 min
+Coverage curves done in 2.5 min
+check: enhancing-recurrence voxels in the cache equal n_enh of the step10 table for all patients: differences = 0
+check [dev]: dcore plan mean coverage 79.21% vs standard plan 79.21% (the standard plan is a 15 mm margin around the core)
+check [dev]: rank_fusion like-for-like (<= 30 mm) minus Table-5 plan: mean +0.000 pp, max |diff| 0.000 pp
+check [dev]: unet like-for-like (<= 30 mm) minus Table-5 plan: mean +0.002 pp, max |diff| 0.103 pp
+check [test]: dcore plan mean coverage 76.17% vs standard plan 76.17% (the standard plan is a 15 mm margin around the core)
+check [test]: rank_fusion like-for-like (<= 30 mm) minus Table-5 plan: mean +0.000 pp, max |diff| 0.002 pp
+check [test]: unet like-for-like (<= 30 mm) minus Table-5 plan: mean +0.000 pp, max |diff| 0.004 pp

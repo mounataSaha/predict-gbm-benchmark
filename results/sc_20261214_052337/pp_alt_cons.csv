@@ -1,0 +1,11 @@
+subject,split,k,vox,enh_in_k,enh_total
+tum_gbm_083,dev,0,1245299,0,1394
+tum_gbm_083,dev,1,14746,0,1394
+tum_gbm_083,dev,2,7435,18,1394
+tum_gbm_083,dev,3,0,0,1394
+tum_gbm_083,dev,4,25138,1376,1394
+tum_gbm_103,test,0,1173501,0,21
+tum_gbm_103,test,1,7909,0,21
+tum_gbm_103,test,2,4864,0,21
+tum_gbm_103,test,3,0,0,21
+tum_gbm_103,test,4,18137,21,21
